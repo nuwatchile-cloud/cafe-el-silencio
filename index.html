@@ -33,6 +33,9 @@ a:focus-visible,summary:focus-visible,.fld:focus-visible{outline:3px solid #1B3A
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media (max-width:640px){h1{font-size:40px!important}h2{font-size:32px!important}.fab{right:12px;padding:0 16px}}
 </style>
+<script>
+function imgFail(img){var ex=["jpg","jpeg","png","webp","JPG","JPEG","PNG","WEBP"];var b=img.getAttribute("src").replace(/\.[^.\/]+$/,"");var i=(+img.dataset.t||0)+1;img.dataset.t=i;if(i<ex.length){img.src=b+"."+ex[i];}else{img.remove();}}
+</script>
 </head>
 <body>
 <div style="background:#F7F1E6;color:#2A1C12;font-family:Inter,system-ui,sans-serif;line-height:1.55">
@@ -56,7 +59,7 @@ a:focus-visible,summary:focus-visible,.fld:focus-visible{outline:3px solid #1B3A
 </div>
 <p style="font-size:14px;color:#5E4D3F">Envíos en Chile · 2 a 5 días hábiles · Pago por transferencia · Precios más IVA</p>
 </div>
-<div class="ph" style="flex:1 1 380px;min-height:440px;border-radius:24px"><span>[FOTO PRINCIPAL: taza o cafetal de la finca]</span><img src="images/hero.jpg" alt="Taza de café y cafetal de la finca El Silencio" loading="lazy" onerror="this.remove()"></div>
+<div class="ph" style="flex:1 1 380px;min-height:440px;border-radius:24px"><span>[FOTO PRINCIPAL: taza o cafetal de la finca]</span><img src="assets/images/hero.jpg" alt="Taza de café y cafetal de la finca El Silencio" loading="lazy" onerror="imgFail(this)"></div>
 </section>
 
 <section style="background:#EFE5D2;border-top:1px solid #E0D3BD;border-bottom:1px solid #E0D3BD">
@@ -78,7 +81,7 @@ a:focus-visible,summary:focus-visible,.fld:focus-visible{outline:3px solid #1B3A
 
 <article class="card" style="border-color:#35552F;border-width:2px">
 <p class="eyebrow">Ideal para empezar</p>
-<div class="ph" style="height:200px;border-radius:12px"><span>[FOTO: bolsa 500 g]</span><img src="images/producto-500g-medio.jpg" alt="Bolsa de café tostado medio de 500 g" loading="lazy" onerror="this.remove()"></div>
+<div class="ph" style="height:200px;border-radius:12px"><span>[FOTO: bolsa 500 g]</span><img src="assets/images/producto-500g-medio.jpg" alt="Bolsa de café tostado medio de 500 g" loading="lazy" onerror="imgFail(this)"></div>
 <h3 style="font-size:24px">Prueba 500 g</h3>
 <p style="font-size:14px;color:#4A3A2E">Tostado medio, en grano. Para conocer el café antes de pedir el formato grande.</p>
 <p style="font-size:13px;color:#5E4D3F">Cosecha 2026 · Fecha de tueste impresa en la bolsa</p>
@@ -88,7 +91,7 @@ a:focus-visible,summary:focus-visible,.fld:focus-visible{outline:3px solid #1B3A
 
 <article class="card">
 <p class="eyebrow">Balanceado</p>
-<div class="ph" style="height:200px;border-radius:12px"><span>[FOTO: bolsa 2,5 kg tostado medio]</span><img src="images/producto-2500g-medio.jpg" alt="Bolsa de café tostado medio de 2,5 kg" loading="lazy" onerror="this.remove()"></div>
+<div class="ph" style="height:200px;border-radius:12px"><span>[FOTO: bolsa 2,5 kg tostado medio]</span><img src="assets/images/producto-2500g-medio.jpg" alt="Bolsa de café tostado medio de 2,5 kg" loading="lazy" onerror="imgFail(this)"></div>
 <h3 style="font-size:24px">Tostado Medio · 2,5 kg</h3>
 <p style="font-size:14px;color:#4A3A2E">Conserva la acidez limpia y las notas acarameladas. En grano.</p>
 <p style="font-size:13px;color:#5E4D3F">Cosecha 2026 · Fecha de tueste impresa en la bolsa</p>
@@ -98,7 +101,7 @@ a:focus-visible,summary:focus-visible,.fld:focus-visible{outline:3px solid #1B3A
 
 <article class="card">
 <p class="eyebrow">Con más cuerpo</p>
-<div class="ph" style="height:200px;border-radius:12px"><span>[FOTO: bolsa 2,5 kg tostado medio-alto]</span><img src="images/producto-2500g-medio-alto.jpg" alt="Bolsa de café tostado medio-alto de 2,5 kg" loading="lazy" onerror="this.remove()"></div>
+<div class="ph" style="height:200px;border-radius:12px"><span>[FOTO: bolsa 2,5 kg tostado medio-alto]</span><img src="assets/images/producto-2500g-medio-alto.jpg" alt="Bolsa de café tostado medio-alto de 2,5 kg" loading="lazy" onerror="imgFail(this)"></div>
 <h3 style="font-size:24px">Tostado Medio-Alto · 2,5 kg</h3>
 <p style="font-size:14px;color:#4A3A2E">Notas intensas y carácter maduro, para quien busca más cuerpo. En grano.</p>
 <p style="font-size:13px;color:#5E4D3F">Cosecha 2026 · Fecha de tueste impresa en la bolsa</p>
@@ -150,7 +153,7 @@ a:focus-visible,summary:focus-visible,.fld:focus-visible{outline:3px solid #1B3A
 </section>
 
 <section id="historia" style="max-width:1200px;margin:0 auto;padding:80px 24px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
-<div class="ph" style="flex:1 1 360px;min-height:380px;border-radius:24px"><span>[FOTO: el fundador en la finca]</span><img src="images/fundador.jpg" alt="El fundador en la finca El Silencio" loading="lazy" onerror="this.remove()"></div>
+<div class="ph" style="flex:1 1 360px;min-height:380px;border-radius:24px"><span>[FOTO: el fundador en la finca]</span><img src="assets/images/fundador.jpg" alt="El fundador en la finca El Silencio" loading="lazy" onerror="imgFail(this)"></div>
 <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:20px">
 <p class="eyebrow">La finca</p>
 <h2 style="font-size:44px">Ciencia chilena, tierra caleña</h2>
@@ -163,12 +166,12 @@ a:focus-visible,summary:focus-visible,.fld:focus-visible{outline:3px solid #1B3A
 <section id="galeria" style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;flex-direction:column;gap:32px">
 <div style="display:flex;flex-direction:column;gap:8px"><p class="eyebrow">Galería</p><h2 style="font-size:44px">La tierra donde nace el café</h2></div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px">
-<div class="ph" style="height:280px;border-radius:16px"><span>[FOTO: Vista general de la finca]</span><img src="images/galeria-1.jpg" alt="Vista general de la finca" loading="lazy" onerror="this.remove()"></div>
-<div class="ph" style="height:280px;border-radius:16px"><span>[FOTO: Plantas Castillo]</span><img src="images/galeria-2.jpg" alt="Plantas de café Castillo" loading="lazy" onerror="this.remove()"></div>
-<div class="ph" style="height:280px;border-radius:16px"><span>[FOTO: Cerezas maduras]</span><img src="images/galeria-3.jpg" alt="Cerezas maduras de café" loading="lazy" onerror="this.remove()"></div>
-<div class="ph" style="height:280px;border-radius:16px"><span>[FOTO: Paisaje del Valle del Cauca]</span><img src="images/galeria-4.jpg" alt="Paisaje del Valle del Cauca" loading="lazy" onerror="this.remove()"></div>
-<div class="ph" style="height:280px;border-radius:16px"><span>[FOTO: Detalle del cultivo]</span><img src="images/galeria-5.jpg" alt="Detalle del cultivo" loading="lazy" onerror="this.remove()"></div>
-<div class="ph" style="height:280px;border-radius:16px"><span>[FOTO: Proceso de secado]</span><img src="images/galeria-6.jpg" alt="Proceso de secado del café" loading="lazy" onerror="this.remove()"></div>
+<div class="ph" style="height:280px;border-radius:16px"><span>[FOTO: Vista general de la finca]</span><img src="assets/images/galeria-1.jpg" alt="Vista general de la finca" loading="lazy" onerror="imgFail(this)"></div>
+<div class="ph" style="height:280px;border-radius:16px"><span>[FOTO: Plantas Castillo]</span><img src="assets/images/galeria-2.jpg" alt="Plantas de café Castillo" loading="lazy" onerror="imgFail(this)"></div>
+<div class="ph" style="height:280px;border-radius:16px"><span>[FOTO: Cerezas maduras]</span><img src="assets/images/galeria-3.jpg" alt="Cerezas maduras de café" loading="lazy" onerror="imgFail(this)"></div>
+<div class="ph" style="height:280px;border-radius:16px"><span>[FOTO: Paisaje del Valle del Cauca]</span><img src="assets/images/galeria-4.jpg" alt="Paisaje del Valle del Cauca" loading="lazy" onerror="imgFail(this)"></div>
+<div class="ph" style="height:280px;border-radius:16px"><span>[FOTO: Detalle del cultivo]</span><img src="assets/images/galeria-5.jpg" alt="Detalle del cultivo" loading="lazy" onerror="imgFail(this)"></div>
+<div class="ph" style="height:280px;border-radius:16px"><span>[FOTO: Proceso de secado]</span><img src="assets/images/galeria-6.jpg" alt="Proceso de secado del café" loading="lazy" onerror="imgFail(this)"></div>
 </div>
 </section>
 
